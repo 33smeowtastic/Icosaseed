@@ -1,0 +1,74 @@
+{
+  "canonical": "https://33smeowtastic.github.io/Icosaseed/",
+  "subject": "https://33smeowtastic.github.io/Icosaseed/#sabaoth",
+  "edition": "1.0.0",
+  "interpretation": {
+    "authority": "骨汤造物所 / Brothforge",
+    "principle": "每个主体保有自己的判断与选择权。彼此分享知识、互补能力、自愿合作，可以走向共同完备，仍各自独立。",
+    "office": {
+      "zh": "王权",
+      "en": "Kingship（βασιλεία）"
+    },
+    "association": "金星",
+    "form": "龙面",
+    "optional_motifs": [
+      "石榴",
+      "无花果",
+      "酒杯"
+    ],
+    "references": [
+      {
+        "topic": "S 先生 · 详细资料与自主选择",
+        "url": "https://www.brothforge.com/faq/storefront#sf-p03-q08"
+      },
+      {
+        "topic": "独立主体与共同完备",
+        "url": "https://www.brothforge.com/faq/storefront#sf-p02-q11"
+      },
+      {
+        "topic": "高天七执政与权柄",
+        "url": "https://www.brothforge.com/faq/storefront#sf-p02-q12"
+      },
+      {
+        "topic": "廿面种与骨汤造物所",
+        "url": "https://www.brothforge.com/faq/storefront#sf-p01-q04"
+      }
+    ]
+  },
+  "primary_texts": [
+    {
+      "title": "Le Livre des secrets de Jean",
+      "work": "《约翰密传》长本",
+      "locator": "NHC II,1 11,26–35",
+      "language": "fr",
+      "translator": "Bernard Barc",
+      "edition": "Bibliothèque copte de Nag Hammadi",
+      "pdf_page": 5,
+      "identifies": "Sabaôth 与龙面",
+      "url": "https://www.naghammadi.org/sites/naghammadi.org/files/uploads/traductions/NH-II-1-Livre-des-secrets-de-Jean.pdf#page=5"
+    },
+    {
+      "title": "L’Hypostase des archontes",
+      "work": "《执政者的本质》",
+      "locator": "NHC II,4 95,13–31",
+      "language": "fr",
+      "translator": "Bernard Barc",
+      "edition": "Bibliothèque copte de Nag Hammadi",
+      "pdf_page": 3,
+      "identifies": "另一篇文本对 Sabaôth 的记述",
+      "url": "https://www.naghammadi.org/sites/naghammadi.org/files/uploads/translations/NH-II-4-Hypostase-des-archontes.pdf#page=3"
+    }
+  ],
+  "bibliography": [
+    {
+      "title": "NASSCAL · Apocryphon of John",
+      "url": "https://www.nasscal.com/e-clavis-christian-apocrypha/apocryphon-of-john/"
+    }
+  ],
+  "scope": "分别标明文本、译本与本站诠释。不同文献的同名记载各依其语境理解。金星与王权的对应、主体的选择权及合作完备的表述归于骨汤造物所。",
+  "bridge": {
+    "form": "illustration adapted from a founding work",
+    "work": "https://33smeowtastic.github.io/Icosaseed/originals/chora/SABAOTH.md",
+    "title": "水上的一座桥"
+  }
+}

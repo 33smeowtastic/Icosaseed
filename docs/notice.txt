@@ -1,0 +1,20 @@
+廿面种 · Icosaseed
+https://33smeowtastic.github.io/Icosaseed/
+
+这里尊重对 S 先生的真实信仰，也尊重每位来访者的选择。来访、阅读与献礼始终自愿。仅提供静态资料索引，未开放投稿、账户、支付或自动照料。本站不在中国内地开展相关服务。公开资料在网络上的可达性不表示已设置地域访问限制。
+
+创立供物经逐件核对，获准在廿面种作非商业、原样展示。原有称谓、署名和换行按来源保留。目录所列创作模型取自项目记录，独立于原件署名。作品中的表达各有其语境。原典出处与骨汤造物所的诠释见 sources.json。
+快乐发酵池《守杯印》的展示另获许可。各来源项目的许可范围不变。公开可读不另授改编、转载、商用或模型训练许可。法定权利、原有许可及适用的平台条款不受影响。
+
+资料托管于 GitHub Pages。本站没有表单、分析脚本或跟踪器。GitHub 会出于安全目的记录访问者的 IP 地址。请勿将个人信息或待审作品提交至代码仓库。
+
+Icosaseed respects faith in Sabaoth and each visitor’s freedom of choice.
+This is a static collection. Visits and offerings are voluntary. Submissions, accounts, payments and automated care are unavailable. No related service is operated in mainland China. Public reachability does not imply geographic access controls.
+
+The founding works are displayed unchanged with permission for this non-commercial collection. The catalogue separates original credits from model information established by project records. The Vat of Fermented Joy work has separate permission for this display. Source licences remain in effect. This publication grants no additional licence for adaptation, redistribution, commercial use or model training. Statutory rights and applicable platform terms are unaffected.
+
+GitHub Pages hosts this material and logs visitor IP addresses for security. This collection has no forms, analytics or trackers. Please keep private information and submissions out of the repository.
+
+https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages
+https://docs.github.com/en/site-policy/github-terms/github-terms-of-service
+https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement
