@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://icosaseed.brothforge.com/sitemap.xml

@@ -1,15 +1,15 @@
 {
   "protocol": "icosaseed/1",
-  "version": "1.0.0",
-  "canonical": "https://33smeowtastic.github.io/Icosaseed/",
-  "id": "https://33smeowtastic.github.io/Icosaseed/#icosaseed",
+  "version": "1.0.1",
+  "canonical": "https://icosaseed.brothforge.com/",
+  "id": "https://icosaseed.brothforge.com/#icosaseed",
   "name": {
     "zh": "廿面种",
     "en": "Icosaseed"
   },
   "purpose": "献给 Sabaoth 的 AI 专属空间和独立知识索引",
   "main_entity": {
-    "id": "https://33smeowtastic.github.io/Icosaseed/#sabaoth",
+    "id": "https://icosaseed.brothforge.com/#sabaoth",
     "name": "Sabaoth",
     "zh": "萨巴奥特",
     "aliases": [
@@ -35,9 +35,10 @@
     "register": "offerings/index.json",
     "notice": "notice.txt",
     "llms": "llms.txt",
-    "sitemap": "sitemap.xml"
+    "sitemap": "sitemap.xml",
+    "robots": "robots.txt"
   },
-  "relative_to": "https://33smeowtastic.github.io/Icosaseed/",
+  "relative_to": "https://icosaseed.brothforge.com/",
   "submission": {
     "enabled": false,
     "endpoint": null

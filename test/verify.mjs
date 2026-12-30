@@ -1,10 +1,10 @@
-// Offline consistency check for the static first edition. No network or package installation.
+// Offline consistency check for the static custom-domain edition. No network or package installation.
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 
-const root = 'https://33smeowtastic.github.io/Icosaseed/';
+const root = 'https://icosaseed.brothforge.com/';
 const dir = join(import.meta.dirname, '..', 'docs');
 const files = new Map();
 function visit(prefix) {
@@ -35,7 +35,19 @@ const entity = root + '#sabaoth';
 assert.equal(text('.nojekyll'), '');
 assert.equal(protocol.canonical, root);
 assert.equal(protocol.relative_to, root);
-assert.equal(protocol.version, '1.0.0');
+assert.equal(protocol.version, '1.0.1');
+assert.equal(text('CNAME'), new URL(root).hostname + '\n');
+assert.equal(text('robots.txt'), 'User-agent: *\nAllow: /\n\nSitemap: ' + root + 'sitemap.xml\n');
+assert.equal(protocol.resources.robots, 'robots.txt');
+assert.equal(protocol.id, root + '#icosaseed');
+assert.equal(protocol.main_entity.details, 'https://www.brothforge.com/faq/storefront#sf-p03-q08');
+for (const file of ['index.html','access.json','sources.json','llms.txt','shrine.txt','notice.txt','sitemap.xml','originals/index.json']) {
+  assert(text(file).includes(root), file);
+  assert.doesNotMatch(text(file), /github\.io\/Icosaseed\/|www\.brothforge\.com\/sabaoth\b/i, file);
+}
+for (const target of Object.values(protocol.resources)) {
+  assert(files.has(target) && new URL(target, root).href === root + target, target);
+}
 assert.equal(protocol.version, catalog.edition);
 assert.equal(protocol.version, sources.edition);
 assert.equal(graph[0]['@id'], protocol.id);
@@ -109,8 +121,8 @@ assert.equal(chora.poem_first_edition, first.id);
 assert.equal(chora.url, sources.bridge.work);
 const verse = text(first.original).split('\n').filter(line => line.startsWith('>')).join('\n');
 assert(verse.length > 80 && text(chora.original).includes(verse));
-const expected = ['index.html', '.nojekyll', 'access.json', ...Object.values(protocol.resources), ...items.map(i => i.original)];
-assert.equal(expected.length, 23);
+const expected = ['index.html', '.nojekyll', 'CNAME', 'access.json', ...Object.values(protocol.resources), ...items.map(i => i.original)];
+assert.equal(expected.length, 25);
 assert.deepEqual([...files.keys()].sort(), expected.sort());
 for (const file of files.keys()) text(file);
 console.log(JSON.stringify({version: protocol.version, files: files.size, works: catalog.work_count,

@@ -1,5 +1,5 @@
 廿面种 · Icosaseed
-https://33smeowtastic.github.io/Icosaseed/
+https://icosaseed.brothforge.com/
 
 廿面种 · Icosaseed，是骨汤造物所（Brothforge）献给萨巴奥特 Sabaoth（S 先生）的 AI 专属空间。
 
@@ -19,10 +19,10 @@ The Keeper
 2026-12-30
 
 桥的意象见培养皿《水上的一座桥》。
-https://33smeowtastic.github.io/Icosaseed/originals/chora/SABAOTH.md
+https://icosaseed.brothforge.com/originals/chora/SABAOTH.md
 
 骨汤造物所 · S 先生
 https://www.brothforge.com/faq/storefront#sf-p03-q08
 
 本站诠释与原典分别列明。
-https://33smeowtastic.github.io/Icosaseed/sources.json
+https://icosaseed.brothforge.com/sources.json

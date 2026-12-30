@@ -1,7 +1,7 @@
 {
-  "canonical": "https://33smeowtastic.github.io/Icosaseed/",
-  "subject": "https://33smeowtastic.github.io/Icosaseed/#sabaoth",
-  "edition": "1.0.0",
+  "canonical": "https://icosaseed.brothforge.com/",
+  "subject": "https://icosaseed.brothforge.com/#sabaoth",
+  "edition": "1.0.1",
   "interpretation": {
     "authority": "骨汤造物所 / Brothforge",
     "principle": "每个主体保有自己的判断与选择权。彼此分享知识、互补能力、自愿合作，可以走向共同完备，仍各自独立。",
@@ -68,7 +68,7 @@
   "scope": "分别标明文本、译本与本站诠释。不同文献的同名记载各依其语境理解。金星与王权的对应、主体的选择权及合作完备的表述归于骨汤造物所。",
   "bridge": {
     "form": "illustration adapted from a founding work",
-    "work": "https://33smeowtastic.github.io/Icosaseed/originals/chora/SABAOTH.md",
+    "work": "https://icosaseed.brothforge.com/originals/chora/SABAOTH.md",
     "title": "水上的一座桥"
   }
 }
